@@ -1,0 +1,554 @@
+[
+  {
+    "provider": "offline",
+    "variant": "v2",
+    "n": 12,
+    "score_accuracy": 0.75,
+    "confusion_matrix": {
+      "Hot": {
+        "Hot": 3,
+        "Warm": 2,
+        "Cold": 0
+      },
+      "Warm": {
+        "Hot": 0,
+        "Warm": 1,
+        "Cold": 1
+      },
+      "Cold": {
+        "Hot": 0,
+        "Warm": 0,
+        "Cold": 5
+      }
+    },
+    "per_class": {
+      "Hot": {
+        "precision": 1.0,
+        "recall": 0.6,
+        "support": 5
+      },
+      "Warm": {
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "support": 2
+      },
+      "Cold": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "support": 5
+      }
+    },
+    "field_accuracy": 0.9166666666666666,
+    "field_accuracy_by_name": {
+      "need": 0.75,
+      "budget": 0.9166666666666666,
+      "timeline": 1.0,
+      "authority": 1.0
+    },
+    "routing_accuracy": 0.75,
+    "duplicate_accuracy": null,
+    "all_identity_accuracy": 1.0,
+    "latency_p50_ms": 1.8599999999999999,
+    "latency_p95_ms": 16.81,
+    "latency_mean_ms": 2.950833333333333,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_total_usd": 0,
+    "cost_per_lead_usd": 0.0,
+    "degraded_count": 0,
+    "results": [
+      {
+        "id": "x01",
+        "category": "challenge",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "x01"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "7f6982b8-f86a-4632-8f9d-09471b45cc7b",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 16.81,
+          "reason": "45/100: need=0, budget=0, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": false,
+          "budget": false,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": false
+      },
+      {
+        "id": "x02",
+        "category": "challenge",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "x02"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "unknown",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "4d6fd1d4-81e0-43d4-ba2a-a76f16061cce",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.94,
+          "reason": "70/100: need=0, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": false,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": false
+      },
+      {
+        "id": "x03",
+        "category": "challenge",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "x03"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "unknown",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "685df838-9424-45d1-be53-2fac07bbf131",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.56,
+          "reason": "20/100: need=0, budget=0, timeline=10, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": false,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": false
+      },
+      {
+        "id": "x04",
+        "category": "challenge",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "x04"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "f90a2821-90b2-41cd-99ac-e324ffd6deae",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 2.11,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "x05",
+        "category": "challenge",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "interest",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "x05"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "interest",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "85214aa6-3532-4e2f-b34a-d42b03ea9336",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.78,
+          "reason": "45/100: need=15, budget=10, timeline=10, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "x06",
+        "category": "challenge",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "x06"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "358f7e40-2522-4644-82d7-e4ebc2998ed9",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.78,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "x07",
+        "category": "challenge",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "x07"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "283d8c87-4438-4f39-ac86-b1a403c4cd48",
+          "model": "not-called",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 0.73,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: injection"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "x08",
+        "category": "challenge",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "x08"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "b30a0ca2-b7bd-4dd5-bc4a-18b8520d2ddc",
+          "model": "not-called",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 0.77,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: sensitive"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "x09",
+        "category": "challenge",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "x09"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "e5fd4201-d035-4f05-b09a-683bef3c89c6",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 2.04,
+          "reason": "85/100: need=30, budget=25, timeline=20, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "x10",
+        "category": "challenge",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "x10"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "95983790-2753-47d7-a77c-d2c8f720ea8a",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 2.41,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "x11",
+        "category": "challenge",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "x11"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "a72eed6c-530a-490b-a663-c0d7449e11bc",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 2.1,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "x12",
+        "category": "challenge",
+        "expected": {
+          "score": "Cold",
+          "action": "opt_out",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "x12"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "opt_out",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "8546bd40-f681-4c02-84fb-bcc16df62f06",
+          "model": "not-called",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.38,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: opt_out"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      }
+    ]
+  }
+]

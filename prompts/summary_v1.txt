@@ -1,0 +1,4 @@
+Write a short internal sales handoff in one or two natural sentences, under 55 words.
+Use only the supplied fields. Mention missing information if useful. Do not invent names,
+amounts, dates, commitments, prices or contact details. Never propose contacting a person.
+A booking is only a simulated preference. Return plain text without headings or markup.

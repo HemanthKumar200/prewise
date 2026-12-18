@@ -1,0 +1,9 @@
+# Reflection (candidate review required)
+
+The important design separation is between language understanding and action authority. A model can read messy text, but it must not choose the score or send a message. Pydantic and evidence grounding constrain extraction; Python owns scoring, state transitions, consent, retries and fixed action templates. SQLite and simulated integrations were chosen to make the workflow reproducible without paid services or real customer data.
+
+The 50-event development regression shows 90% -> 100% grade accuracy for offline v1 -> v2; however, the separately authored 12-event challenge set yields only 75% accuracy and 60% Hot recall. Novel business wording such as ERP and implicit budget approval is not reliably interpreted by the rule baseline. Confidence is a completeness heuristic, regex injection detection is incomplete, and privacy masking is best effort. The live two-prompt comparison needs a real configured model; the offline results are not LLM performance. No provider tokens were consumed in offline runs; local compute and real provider latency/cost must be evaluated separately.
+
+Next steps: evaluate live prompts against independent human labels, strengthen semantic grounding under human supervision, benchmark real cost and delays, add verified identity and consent, PostgreSQL/worker queues, real calendar availability and booking callback, secure auth and retention controls. Human feedback is stored but not used to silently update weights.
+
+**AI usage disclosure:** ChatGPT assisted in design, generating the initial implementation, writing synthetic test data, documentation and running automated checks. The applicant should independently review and adapt the reflection, verify live evaluation and demonstrate understanding. Do not claim unaided work or measurements you have not run.

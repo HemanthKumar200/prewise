@@ -1,0 +1,121 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "need": {
+      "default": "unknown",
+      "enum": [
+        "defined",
+        "interest",
+        "out_of_scope",
+        "unknown"
+      ],
+      "title": "Need",
+      "type": "string"
+    },
+    "budget": {
+      "default": "unknown",
+      "enum": [
+        "confirmed",
+        "possible",
+        "none",
+        "unknown"
+      ],
+      "title": "Budget",
+      "type": "string"
+    },
+    "timeline": {
+      "default": "unknown",
+      "enum": [
+        "urgent",
+        "planned",
+        "unknown"
+      ],
+      "title": "Timeline",
+      "type": "string"
+    },
+    "authority": {
+      "default": "unknown",
+      "enum": [
+        "decision_maker",
+        "not_decision_maker",
+        "unknown"
+      ],
+      "title": "Authority",
+      "type": "string"
+    },
+    "need_detail": {
+      "anyOf": [
+        {
+          "maxLength": 300,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Need Detail"
+    },
+    "budget_detail": {
+      "anyOf": [
+        {
+          "maxLength": 200,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Budget Detail"
+    },
+    "timeline_detail": {
+      "anyOf": [
+        {
+          "maxLength": 200,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Timeline Detail"
+    },
+    "company": {
+      "anyOf": [
+        {
+          "maxLength": 120,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Company"
+    },
+    "location": {
+      "anyOf": [
+        {
+          "maxLength": 120,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Location"
+    },
+    "evidence": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Evidence",
+      "type": "object"
+    }
+  },
+  "title": "Qualification",
+  "type": "object"
+}

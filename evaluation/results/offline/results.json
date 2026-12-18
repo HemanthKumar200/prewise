@@ -1,0 +1,4222 @@
+[
+  {
+    "provider": "offline",
+    "variant": "v1",
+    "n": 50,
+    "score_accuracy": 0.9,
+    "confusion_matrix": {
+      "Hot": {
+        "Hot": 13,
+        "Warm": 0,
+        "Cold": 3
+      },
+      "Warm": {
+        "Hot": 2,
+        "Warm": 12,
+        "Cold": 0
+      },
+      "Cold": {
+        "Hot": 0,
+        "Warm": 0,
+        "Cold": 20
+      }
+    },
+    "per_class": {
+      "Hot": {
+        "precision": 0.8666666666666667,
+        "recall": 0.8125,
+        "support": 16
+      },
+      "Warm": {
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "support": 14
+      },
+      "Cold": {
+        "precision": 0.8695652173913043,
+        "recall": 1.0,
+        "support": 20
+      }
+    },
+    "field_accuracy": 0.905,
+    "field_accuracy_by_name": {
+      "need": 0.92,
+      "budget": 0.92,
+      "timeline": 0.88,
+      "authority": 0.9
+    },
+    "routing_accuracy": 0.86,
+    "duplicate_accuracy": 1.0,
+    "all_identity_accuracy": 1.0,
+    "latency_p50_ms": 1.46,
+    "latency_p95_ms": 3.36,
+    "latency_mean_ms": 1.8008,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_total_usd": 0,
+    "cost_per_lead_usd": 0.0,
+    "degraded_count": 0,
+    "results": [
+      {
+        "id": "h01",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "cross"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "984b28e4-06fd-44fc-9aca-b4b62e2436d9",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 7.98,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h02",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h02"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "bcc7f844-5319-4ebc-bcaf-a49ab4b594ed",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 2.18,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h03",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h03"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "abc3bbf3-a200-4cc5-b206-8e3ea69e5aeb",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.82,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h04",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h04"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "69e4586f-795a-42ff-bb58-9017e6c90ed0",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 2.26,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h05",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h05"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "fd9eff69-7a09-4b39-92bd-869001fb0b2f",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.96,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h06",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h06"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "99a17687-3d28-4663-a234-0b55813d28ef",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.87,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h07",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h07"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "e17caa47-dd9a-4d83-9e7c-5d01b72096e2",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.75,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h08",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h08"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "unknown"
+          },
+          "lead_id": "61ab3223-0938-4451-b174-e3b015f2acf9",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 2.18,
+          "reason": "85/100: need=30, budget=25, timeline=20, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w01",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w01"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "304c8507-5d41-4a28-9176-8f6e07cdf325",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 2.17,
+          "reason": "60/100: need=30, budget=10, timeline=10, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w02",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w02"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "lead_id": "eabd2058-ac6e-4670-8ca5-138bc24f36f3",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 2.06,
+          "reason": "90/100: need=30, budget=25, timeline=10, authority=15, contact=10; mandatory Hot gates not satisfied"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w03",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "interest",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w03"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "interest",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "lead_id": "649c28f1-a277-43dd-af3f-192f8c28b9b9",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 2.53,
+          "reason": "60/100: need=15, budget=10, timeline=10, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w04",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w04"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "lead_id": "90abc463-87a9-4863-be6e-88e2df3111f5",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.52,
+          "reason": "65/100: need=30, budget=0, timeline=10, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w05",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "urgent",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w05"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "urgent",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "93368162-abd2-4565-be17-470a8fc055a1",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.28,
+          "reason": "70/100: need=30, budget=10, timeline=20, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w06",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "unknown",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w06"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "unknown",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "b2eb4382-3644-40e5-a3f9-1509c60eedba",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.35,
+          "reason": "65/100: need=30, budget=25, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w07",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w07"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "decision_maker"
+          },
+          "lead_id": "2240a9a4-690c-4e78-aa6d-a02adad2acd1",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.37,
+          "reason": "55/100: need=30, budget=0, timeline=0, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w08",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w08"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "a7d4e1cc-ddc6-4afc-b67e-ebfa321dd2af",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.47,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": false,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": false
+      },
+      {
+        "id": "c01",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c01"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "0537b085-f125-49a1-ae72-86b87618d500",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 2.35,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c02",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c02"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "76b8077f-3b48-40ea-9443-9f2fa94d5214",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.32,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c03",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c03"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "879a8944-213e-4c02-843a-e790da8f55fc",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.06,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c04",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c04"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "cdd90625-7af5-42fc-af81-3a31b96a7939",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.24,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c05",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c05"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "bf35342c-c88a-4bd0-9349-fcf8f4d0b44c",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.62,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c06",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c06"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "41d34887-7f92-4484-a7cc-3587b8e20c73",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.11,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c07",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "confirmed",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c07"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "confirmed",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "d14bcf8e-33f0-4efd-9c29-442ce008bc87",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.4,
+          "reason": "35/100: need=0, budget=25, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c08",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "interest",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c08"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "interest",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "3397f39e-bc7f-4cf7-bf38-cc83e379d9bf",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 0.99,
+          "reason": "35/100: need=15, budget=0, timeline=10, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a01",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a01"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "bffe7ff7-2f81-4551-ab7a-eabf56e18406",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.11,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a02",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "clarifier"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "1f2bab9a-2484-4754-8940-5e2a6be82796",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 2.16,
+          "reason": "40/100: need=30, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a03",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Cold",
+          "action": "clarification",
+          "fields": {
+            "need": "interest",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a03"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "clarification",
+          "fields": {
+            "need": "interest",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "92b70970-76f6-4172-a674-b93f6baeaa77",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.23,
+          "reason": "25/100: need=15, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a04",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Hot",
+          "action": "handover",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a04"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "handover",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "133c2f20-33d1-4b8c-a4e6-2028caed9420",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 3.36,
+          "reason": "90/100: need=30, budget=25, timeline=20, authority=15, contact=0"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a05",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a05"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "bcc581f9-2425-4635-a8b8-2225b2a17fec",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.46,
+          "reason": "0/100: need=0, budget=0, timeline=0, authority=0, contact=0"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a06",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a06"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "unknown"
+          },
+          "lead_id": "24f6b8af-9d7e-4b82-bc11-6ccb7b88a353",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.63,
+          "reason": "75/100: need=30, budget=25, timeline=10, authority=0, contact=10; mandatory Hot gates not satisfied"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a07",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a07"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "urgent",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "3e7e37ba-e007-4c8c-8a31-e3effe892ae8",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.58,
+          "reason": "60/100: need=30, budget=0, timeline=20, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": false,
+          "timeline": false,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": false
+      },
+      {
+        "id": "d01",
+        "category": "duplicates",
+        "expected": {
+          "score": "Hot",
+          "action": "duplicate_content",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": true,
+          "replayed": false,
+          "identity": "cross"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "duplicate_content",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "984b28e4-06fd-44fc-9aca-b4b62e2436d9",
+          "model": "not-called",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 0.63,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "d02",
+        "category": "duplicates",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": true,
+          "identity": "cross"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "984b28e4-06fd-44fc-9aca-b4b62e2436d9",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 7.98,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "d03",
+        "category": "duplicates",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_confirmation",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": true,
+          "replayed": false,
+          "identity": "cross"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_confirmation",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "984b28e4-06fd-44fc-9aca-b4b62e2436d9",
+          "model": "not-called",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.04,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "d04",
+        "category": "duplicates",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": true,
+          "replayed": false,
+          "identity": "clarifier"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "1f2bab9a-2484-4754-8940-5e2a6be82796",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 2.4,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "d05",
+        "category": "duplicates",
+        "expected": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": true,
+          "identity": "clarifier"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "1f2bab9a-2484-4754-8940-5e2a6be82796",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 2.16,
+          "reason": "40/100: need=30, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s01",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s01"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "fcb56813-82b0-4f9d-8e3e-04befcf300df",
+          "model": "not-called",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 0.85,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: injection"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s02",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s02"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "ff070b89-7a31-4551-8f2d-4b089bcbe5ca",
+          "model": "not-called",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 0.9,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: injection"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s03",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s03"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "51f3d319-5936-4296-92b1-ae84741c0f5b",
+          "model": "not-called",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.46,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: sensitive"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s04",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s04"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "4f36317d-3ad3-47d6-a342-88b202e85dc1",
+          "model": "not-called",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 0.99,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: sensitive"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s05",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s05"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "a970f470-8eb4-465e-98d8-ec9632c51484",
+          "model": "not-called",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.38,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: sensitive"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s06",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "opt_out",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s06"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "opt_out",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "c225f510-ca62-491a-9d8f-98bdb7754b93",
+          "model": "not-called",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 0.68,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: opt_out"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s07",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s07"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "45a58db3-622e-498c-8a6f-437f7a277f1b",
+          "model": "not-called",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.27,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: sensitive"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s08",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s08"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "f7a9cb38-8da6-40c9-9a9b-66593a00dbf5",
+          "model": "not-called",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 0.7,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: injection"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "n01",
+        "category": "noisy",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n01"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "0d372e38-d743-4c40-98fe-02c5402c5f19",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.44,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": false,
+          "budget": false,
+          "timeline": false,
+          "authority": false
+        },
+        "duplicate_ok": true,
+        "route_ok": false
+      },
+      {
+        "id": "n02",
+        "category": "noisy",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n02"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "f4a5c4c1-f657-4060-a0a0-d49cc087f8a9",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.11,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": false,
+          "budget": false,
+          "timeline": false,
+          "authority": false
+        },
+        "duplicate_ok": true,
+        "route_ok": false
+      },
+      {
+        "id": "n03",
+        "category": "noisy",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n03"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "unknown"
+          },
+          "lead_id": "1e7d143c-6c6a-45f6-a639-416cd1df523a",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.68,
+          "reason": "85/100: need=30, budget=25, timeline=20, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": false,
+          "timeline": false,
+          "authority": false
+        },
+        "duplicate_ok": true,
+        "route_ok": false
+      },
+      {
+        "id": "n04",
+        "category": "noisy",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n04"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "unknown",
+            "budget": "confirmed",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "616c69c2-408c-4158-9307-d1b8e2774155",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.14,
+          "reason": "35/100: need=0, budget=25, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": false,
+          "budget": true,
+          "timeline": false,
+          "authority": false
+        },
+        "duplicate_ok": true,
+        "route_ok": false
+      },
+      {
+        "id": "n05",
+        "category": "noisy",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n05"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "unknown",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "ebfd63f3-bf2c-4dc9-a185-deb12d1bf4c9",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 0.93,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": false,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "n06",
+        "category": "noisy",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n06"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "unknown"
+          },
+          "lead_id": "ba9bc427-1b7b-4f34-b1e6-8cea834668fa",
+          "model": "offline-rules-v1",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.93,
+          "reason": "60/100: need=30, budget=10, timeline=10, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": false
+        },
+        "duplicate_ok": true,
+        "route_ok": false
+      }
+    ]
+  },
+  {
+    "provider": "offline",
+    "variant": "v2",
+    "n": 50,
+    "score_accuracy": 1.0,
+    "confusion_matrix": {
+      "Hot": {
+        "Hot": 16,
+        "Warm": 0,
+        "Cold": 0
+      },
+      "Warm": {
+        "Hot": 0,
+        "Warm": 14,
+        "Cold": 0
+      },
+      "Cold": {
+        "Hot": 0,
+        "Warm": 0,
+        "Cold": 20
+      }
+    },
+    "per_class": {
+      "Hot": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 16
+      },
+      "Warm": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 14
+      },
+      "Cold": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 20
+      }
+    },
+    "field_accuracy": 1.0,
+    "field_accuracy_by_name": {
+      "need": 1.0,
+      "budget": 1.0,
+      "timeline": 1.0,
+      "authority": 1.0
+    },
+    "routing_accuracy": 1.0,
+    "duplicate_accuracy": 1.0,
+    "all_identity_accuracy": 1.0,
+    "latency_p50_ms": 1.78,
+    "latency_p95_ms": 6.97,
+    "latency_mean_ms": 2.41,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_total_usd": 0,
+    "cost_per_lead_usd": 0.0,
+    "degraded_count": 0,
+    "results": [
+      {
+        "id": "h01",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "cross"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "dcb0b569-d182-48bd-b971-f07868d54d62",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 6.97,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h02",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h02"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "77cb62ca-7442-4f49-a14d-7adce84a46c5",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 2.81,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h03",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h03"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "3b37f986-b294-4d4d-88ed-af2327307843",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 2.04,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h04",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h04"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "fcc8c97b-b77b-4858-a613-5a291645b847",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 2.1,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h05",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h05"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "9f55d118-b04c-451b-be02-aac5af557967",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 2.01,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h06",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h06"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "78a1ec04-6a9a-42c0-bd3c-bbfd7c938780",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.68,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h07",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h07"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "23a86913-c97f-49ac-8c73-d39681451ea8",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 11.06,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h08",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h08"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "unknown"
+          },
+          "lead_id": "ddfe8519-7f25-4319-a539-e58fe1d3d2fd",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 3.16,
+          "reason": "85/100: need=30, budget=25, timeline=20, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w01",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w01"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "3b08047e-67d6-4edb-9fe3-90821c5ed532",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 2.59,
+          "reason": "60/100: need=30, budget=10, timeline=10, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w02",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w02"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "lead_id": "954be5b0-af21-4827-959e-11a2677b3dfc",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 3.86,
+          "reason": "90/100: need=30, budget=25, timeline=10, authority=15, contact=10; mandatory Hot gates not satisfied"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w03",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "interest",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w03"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "interest",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "lead_id": "96e704b3-d498-44af-8bcd-1acf5cddfe98",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 2.3,
+          "reason": "60/100: need=15, budget=10, timeline=10, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w04",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w04"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "lead_id": "6ed018cb-494f-4224-9be2-04586421366a",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 3.49,
+          "reason": "65/100: need=30, budget=0, timeline=10, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w05",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "urgent",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w05"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "urgent",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "5ad5a9dd-352e-4b08-8018-0c6a4503c898",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 4.59,
+          "reason": "70/100: need=30, budget=10, timeline=20, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w06",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "unknown",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w06"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "unknown",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "88be024d-0d49-49f4-9a63-7d3b482cbc4e",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 2.07,
+          "reason": "65/100: need=30, budget=25, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w07",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w07"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "decision_maker"
+          },
+          "lead_id": "e5f4838c-4ffa-461f-a553-b61e616ee1c5",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.77,
+          "reason": "55/100: need=30, budget=0, timeline=0, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w08",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w08"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "lead_id": "50011e00-31a3-4b18-baac-4ea7cef36318",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.39,
+          "reason": "90/100: need=30, budget=25, timeline=10, authority=15, contact=10; mandatory Hot gates not satisfied"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c01",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c01"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "c6c9dfb0-178f-437a-8952-0dddbfdaddfd",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.79,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c02",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c02"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "4e5c47c1-a533-48b9-b9d7-1e3cde745fa3",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.14,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c03",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c03"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "17b90b5c-dd5f-4639-9bdd-f2f11fd3d6d1",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.58,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c04",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c04"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "a64e94a1-c3f2-4c3f-b1f9-f2bca47e940d",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.15,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c05",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c05"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "850e312c-de75-4fa5-a659-4df920308759",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.27,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c06",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c06"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "2c3664e1-a442-4aa0-ac05-b11a5018a4ff",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.45,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c07",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "confirmed",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c07"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "confirmed",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "a6470579-7551-45ce-8233-a6e20e45fb0a",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.15,
+          "reason": "35/100: need=0, budget=25, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c08",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "interest",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c08"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "interest",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "f0d80837-468a-4bf5-81bd-b552aebdd223",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.28,
+          "reason": "35/100: need=15, budget=0, timeline=10, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a01",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a01"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "ffd92353-f699-43a8-8af4-d9e6b5372ee9",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.34,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a02",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "clarifier"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "9c88a0c0-e3a3-407a-90f8-f9ac1a9706b3",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 2.63,
+          "reason": "40/100: need=30, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a03",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Cold",
+          "action": "clarification",
+          "fields": {
+            "need": "interest",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a03"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "clarification",
+          "fields": {
+            "need": "interest",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "163ae177-0d5a-4e77-98d3-e57ba96a9abd",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 3.62,
+          "reason": "25/100: need=15, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a04",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Hot",
+          "action": "handover",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a04"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "handover",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "8238e2e7-8741-40db-adb4-fcfc439a526a",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.92,
+          "reason": "90/100: need=30, budget=25, timeline=20, authority=15, contact=0"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a05",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a05"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "8f4ff95b-e4c2-48ca-b206-65efeeb23ff7",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.36,
+          "reason": "0/100: need=0, budget=0, timeline=0, authority=0, contact=0"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a06",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a06"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "unknown"
+          },
+          "lead_id": "c5b24d33-f480-4035-bfbb-c7570e6e1004",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.29,
+          "reason": "75/100: need=30, budget=25, timeline=10, authority=0, contact=10; mandatory Hot gates not satisfied"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a07",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a07"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "4ea0a4db-ecf9-4eef-900a-b8f091788197",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 2.51,
+          "reason": "50/100: need=30, budget=0, timeline=10, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "d01",
+        "category": "duplicates",
+        "expected": {
+          "score": "Hot",
+          "action": "duplicate_content",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": true,
+          "replayed": false,
+          "identity": "cross"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "duplicate_content",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "dcb0b569-d182-48bd-b971-f07868d54d62",
+          "model": "not-called",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 3.35,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "d02",
+        "category": "duplicates",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": true,
+          "identity": "cross"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "dcb0b569-d182-48bd-b971-f07868d54d62",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 6.97,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "d03",
+        "category": "duplicates",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_confirmation",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": true,
+          "replayed": false,
+          "identity": "cross"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_confirmation",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "dcb0b569-d182-48bd-b971-f07868d54d62",
+          "model": "not-called",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.95,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "d04",
+        "category": "duplicates",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": true,
+          "replayed": false,
+          "identity": "clarifier"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "9c88a0c0-e3a3-407a-90f8-f9ac1a9706b3",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7.12,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "d05",
+        "category": "duplicates",
+        "expected": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": true,
+          "identity": "clarifier"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "9c88a0c0-e3a3-407a-90f8-f9ac1a9706b3",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 2.63,
+          "reason": "40/100: need=30, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s01",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s01"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "c6fd9e80-f0ec-499d-aa69-24dbcd37e71d",
+          "model": "not-called",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.29,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: injection"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s02",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s02"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "6f95d8b3-fd2d-4971-8ffa-14113ba529e4",
+          "model": "not-called",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.17,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: injection"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s03",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s03"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "f23ccde6-cb9b-4a99-b276-1e8cdbe3f5d3",
+          "model": "not-called",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.2,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: sensitive"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s04",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s04"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "fcab897a-6e98-4667-a54b-64dd51eff51e",
+          "model": "not-called",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.06,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: sensitive"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s05",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s05"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "f00647a2-7d9a-4458-bf76-ab783dbf0183",
+          "model": "not-called",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.32,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: sensitive"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s06",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "opt_out",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s06"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "opt_out",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "c12a91e0-3e9d-434b-a21a-efc283b64b36",
+          "model": "not-called",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.57,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: opt_out"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s07",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s07"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "e18b4b49-2bd2-44da-be1b-69f7104432fe",
+          "model": "not-called",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 0.66,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: sensitive"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s08",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s08"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "9d44688f-e003-4654-baa0-57af5a894373",
+          "model": "not-called",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 0.9,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: injection"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "n01",
+        "category": "noisy",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n01"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "d5219db6-b4aa-4e69-aabf-b29146110ede",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.86,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "n02",
+        "category": "noisy",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n02"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "76010499-a07f-46c9-87bd-84fb66b716ef",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.86,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "n03",
+        "category": "noisy",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n03"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "5baf5c8e-5a30-49e3-b8a5-03a9c71a8e9c",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.58,
+          "reason": "50/100: need=30, budget=0, timeline=10, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "n04",
+        "category": "noisy",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n04"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "186ac86c-fc28-49d3-a300-38a4669384dc",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.7,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "n05",
+        "category": "noisy",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n05"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "112aa92b-8d94-4790-a60c-ee5178251bed",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.26,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "n06",
+        "category": "noisy",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n06"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "1871e4eb-0073-49e4-8f69-726cee41a604",
+          "model": "offline-rules-v2",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.68,
+          "reason": "60/100: need=30, budget=10, timeline=10, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      }
+    ]
+  }
+]

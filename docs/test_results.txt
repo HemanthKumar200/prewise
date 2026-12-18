@@ -1,0 +1,28 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_malformed_json_then_repair (test_workflow.ExtractionTests.test_malformed_json_then_repair) ... ok
+test_negative_overrides (test_workflow.ExtractionTests.test_negative_overrides) ... ok
+test_regression_dataset (test_workflow.ExtractionTests.test_regression_dataset) ... ok
+test_timeout_exhaustion (test_workflow.ExtractionTests.test_timeout_exhaustion) ... ok
+test_unsupported_evidence_removed (test_workflow.ExtractionTests.test_unsupported_evidence_removed) ... ok
+test_booking_conversation (test_workflow.WorkflowTests.test_booking_conversation) ... ok
+test_clarify_then_score_and_expire (test_workflow.WorkflowTests.test_clarify_then_score_and_expire) ... ok
+test_crm_failure_queues_event (test_workflow.WorkflowTests.test_crm_failure_queues_event) ... ok
+test_cross_channel_dedup_replay_conflict (test_workflow.WorkflowTests.test_cross_channel_dedup_replay_conflict) ... ok
+test_delivery_retry (test_workflow.WorkflowTests.test_delivery_retry) ... ok
+test_explicit_dm_contact_dedupe (test_workflow.WorkflowTests.test_explicit_dm_contact_dedupe) ... ok
+test_hot_warm_cold_adversarial (test_workflow.WorkflowTests.test_hot_warm_cold_adversarial) ... ok
+test_http_api (test_workflow.WorkflowTests.test_http_api) ... ok
+test_identity_conflict_review (test_workflow.WorkflowTests.test_identity_conflict_review) ... ok
+test_low_confidence_and_missing_contact (test_workflow.WorkflowTests.test_low_confidence_and_missing_contact) ... ok
+test_message_cap (test_workflow.WorkflowTests.test_message_cap) ... ok
+test_optout_no_more_messages (test_workflow.WorkflowTests.test_optout_no_more_messages) ... ok
+test_pii_masking (test_workflow.WorkflowTests.test_pii_masking) ... ok
+test_provider_fallback_handover (test_workflow.WorkflowTests.test_provider_fallback_handover) ... ok
+test_sensitive_cancels_failed_delivery (test_workflow.WorkflowTests.test_sensitive_cancels_failed_delivery) ... ok
+test_status_transition_enforced (test_workflow.WorkflowTests.test_status_transition_enforced) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.477s
+
+OK

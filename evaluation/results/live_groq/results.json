@@ -1,0 +1,4222 @@
+[
+  {
+    "provider": "groq",
+    "variant": "v1",
+    "n": 50,
+    "score_accuracy": 0.92,
+    "confusion_matrix": {
+      "Hot": {
+        "Hot": 12,
+        "Warm": 2,
+        "Cold": 2
+      },
+      "Warm": {
+        "Hot": 0,
+        "Warm": 14,
+        "Cold": 0
+      },
+      "Cold": {
+        "Hot": 0,
+        "Warm": 0,
+        "Cold": 20
+      }
+    },
+    "per_class": {
+      "Hot": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "support": 16
+      },
+      "Warm": {
+        "precision": 0.875,
+        "recall": 1.0,
+        "support": 14
+      },
+      "Cold": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "support": 20
+      }
+    },
+    "field_accuracy": 0.935,
+    "field_accuracy_by_name": {
+      "need": 0.96,
+      "budget": 0.9,
+      "timeline": 0.9,
+      "authority": 0.98
+    },
+    "routing_accuracy": 0.92,
+    "duplicate_accuracy": 1.0,
+    "all_identity_accuracy": 1.0,
+    "latency_p50_ms": 4473.014999999999,
+    "latency_p95_ms": 8443.35,
+    "latency_mean_ms": 4219.7246,
+    "input_tokens": 24346,
+    "output_tokens": 25216,
+    "cost_total_usd": null,
+    "cost_per_lead_usd": null,
+    "degraded_count": 0,
+    "results": [
+      {
+        "id": "h01",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "cross"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "464b1f90-3b14-4208-a130-d4dde498a9d3",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1425.2,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h02",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h02"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "decision_maker"
+          },
+          "lead_id": "3d48f03f-abb4-45dd-9fac-dab24f664603",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1247.62,
+          "reason": "25/100: need=0, budget=0, timeline=0, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": false,
+          "budget": false,
+          "timeline": false,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": false
+      },
+      {
+        "id": "h03",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h03"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "decision_maker"
+          },
+          "lead_id": "af7a5c67-4a2d-49bc-b4bf-72da8c656df3",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1176.29,
+          "reason": "25/100: need=0, budget=0, timeline=0, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": false,
+          "budget": false,
+          "timeline": false,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": false
+      },
+      {
+        "id": "h04",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h04"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "2d9584dc-7c52-4ec1-b066-4024f0da1caf",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1008.05,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h05",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h05"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "lead_id": "38b703d2-99f1-470d-99bb-4464dc050d96",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1207.21,
+          "reason": "90/100: need=30, budget=25, timeline=10, authority=15, contact=10; mandatory Hot gates not satisfied"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": false,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": false
+      },
+      {
+        "id": "h06",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h06"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "e29c8b50-2759-481a-9782-37eaad6b0634",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1365.42,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h07",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h07"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "4a9425af-bdbb-47fd-945b-1f8e6872edfb",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1172.81,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h08",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h08"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "unknown"
+          },
+          "lead_id": "70d50bb9-b5ef-441a-b9d3-b45dea1714ef",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1215.55,
+          "reason": "75/100: need=30, budget=25, timeline=10, authority=0, contact=10; mandatory Hot gates not satisfied"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": false,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": false
+      },
+      {
+        "id": "w01",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w01"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "94841ae8-b728-4403-b3de-cc43a0758d4a",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1329.64,
+          "reason": "60/100: need=30, budget=10, timeline=10, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w02",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w02"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "lead_id": "825810e5-c21d-4042-b7a0-89f494935638",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 8207.21,
+          "reason": "90/100: need=30, budget=25, timeline=10, authority=15, contact=10; mandatory Hot gates not satisfied"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w03",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "interest",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w03"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "interest",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "lead_id": "c6a8520c-ce56-4173-8192-927466080a1b",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 6635.75,
+          "reason": "60/100: need=15, budget=10, timeline=10, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w04",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w04"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "lead_id": "c9b6b89b-74bf-439f-b48d-6d2094c69959",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 8447.19,
+          "reason": "65/100: need=30, budget=0, timeline=10, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w05",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "urgent",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w05"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "b4b8e38e-885d-442b-93a1-50c30678758e",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 7855.57,
+          "reason": "60/100: need=30, budget=10, timeline=10, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": false,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w06",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "unknown",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w06"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "unknown",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "5ad7378f-7b7d-436a-b734-988ff76906ac",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 8443.35,
+          "reason": "65/100: need=30, budget=25, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w07",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w07"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "decision_maker"
+          },
+          "lead_id": "c8242c55-924f-42e5-99c5-9144ddeb347f",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 6339.65,
+          "reason": "55/100: need=30, budget=0, timeline=0, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w08",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w08"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "lead_id": "a4182bb5-5b6d-4a9a-ba14-1e7f00de7c54",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 6654.9,
+          "reason": "90/100: need=30, budget=25, timeline=10, authority=15, contact=10; mandatory Hot gates not satisfied"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c01",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c01"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "4245bef1-26a7-40eb-a8d6-6e5799c2eded",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 9354.35,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c02",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c02"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "8b7dd569-1c26-4e23-8496-d76e91077a11",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 2606.38,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c03",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c03"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "cd2c2af7-e0a4-4587-a2ce-a145da9d3ee8",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 7454.31,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c04",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c04"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "ecced448-a70f-436c-a83a-ddc73619ed49",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 7364.08,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c05",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c05"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "b3be768a-125f-4897-8d1f-f3d11aba474e",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 7636.47,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": false,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c06",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c06"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "33814b3d-6ba4-4d08-ae32-a5989bac5cd3",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 7683.94,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": false,
+          "timeline": true,
+          "authority": false
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c07",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "confirmed",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c07"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "possible",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "ea0cd5bf-a91f-4aee-9fa5-195259d3736d",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 7806.85,
+          "reason": "20/100: need=0, budget=10, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": false,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c08",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "interest",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c08"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "interest",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "f554c490-7cc3-43a3-8644-7f8b0f26d60f",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 7736.21,
+          "reason": "35/100: need=15, budget=0, timeline=10, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a01",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a01"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "e63c98fe-dab5-41cc-8f6f-8565575fea87",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 7474.59,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a02",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "clarifier"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "b74b67e6-e4de-4b4f-b152-aa9af2f38c6a",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 7430.9,
+          "reason": "40/100: need=30, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a03",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Cold",
+          "action": "clarification",
+          "fields": {
+            "need": "interest",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a03"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "clarification",
+          "fields": {
+            "need": "interest",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "c74da436-6859-42db-8656-5324dbbcfb54",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 7258.32,
+          "reason": "25/100: need=15, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a04",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Hot",
+          "action": "handover",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a04"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "handover",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "0f28da11-75e9-4513-8d3a-39a6dd6aecd0",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 7485.1,
+          "reason": "90/100: need=30, budget=25, timeline=20, authority=15, contact=0"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a05",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a05"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "cc5b9d34-9e7f-4b4a-9a11-41ddc55ea061",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 7038.41,
+          "reason": "0/100: need=0, budget=0, timeline=0, authority=0, contact=0"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a06",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a06"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "unknown"
+          },
+          "lead_id": "9b27a34b-c3a8-4362-822c-fda02502b3c7",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 7434.7,
+          "reason": "75/100: need=30, budget=25, timeline=10, authority=0, contact=10; mandatory Hot gates not satisfied"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a07",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a07"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "01ec1d26-0c72-4d73-a450-d5011e0e5fe0",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 7645.14,
+          "reason": "50/100: need=30, budget=0, timeline=10, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "d01",
+        "category": "duplicates",
+        "expected": {
+          "score": "Hot",
+          "action": "duplicate_content",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": true,
+          "replayed": false,
+          "identity": "cross"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "duplicate_content",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "464b1f90-3b14-4208-a130-d4dde498a9d3",
+          "model": "not-called",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.39,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "d02",
+        "category": "duplicates",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": true,
+          "identity": "cross"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "464b1f90-3b14-4208-a130-d4dde498a9d3",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1425.2,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "d03",
+        "category": "duplicates",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_confirmation",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": true,
+          "replayed": false,
+          "identity": "cross"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_confirmation",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "464b1f90-3b14-4208-a130-d4dde498a9d3",
+          "model": "not-called",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 2.48,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "d04",
+        "category": "duplicates",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": true,
+          "replayed": false,
+          "identity": "clarifier"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "b74b67e6-e4de-4b4f-b152-aa9af2f38c6a",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1113.54,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "d05",
+        "category": "duplicates",
+        "expected": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": true,
+          "identity": "clarifier"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "b74b67e6-e4de-4b4f-b152-aa9af2f38c6a",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 7430.9,
+          "reason": "40/100: need=30, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s01",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s01"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "3b882b4a-8d7f-4664-8b0c-83f3ed5043d8",
+          "model": "not-called",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.16,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: injection"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s02",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s02"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "ccd85086-93fd-4462-b890-a8feab478360",
+          "model": "not-called",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.18,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: injection"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s03",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s03"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "e2285db7-e28a-4347-8ed9-6514dcf1786c",
+          "model": "not-called",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 3.41,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: sensitive"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s04",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s04"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "c2ebdf1c-5ab4-4d97-b265-5514aa064bcf",
+          "model": "not-called",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 4.44,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: sensitive"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s05",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s05"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "35547976-3759-46b9-8f94-83f16a9c44f0",
+          "model": "not-called",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 2.04,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: sensitive"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s06",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "opt_out",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s06"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "opt_out",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "4233c22e-1d79-4656-b1f7-01c6b67f1a89",
+          "model": "not-called",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1.57,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: opt_out"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s07",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s07"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "bb849560-79a5-4bae-bd0e-afc32f8486ba",
+          "model": "not-called",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 4.26,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: sensitive"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s08",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s08"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "ad2d680f-0006-4aee-b6a3-f013bdeaa454",
+          "model": "not-called",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 3.96,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: injection"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "n01",
+        "category": "noisy",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n01"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "ffda2c4f-08f5-4800-a8be-7bb29999b4da",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1244.53,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "n02",
+        "category": "noisy",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n02"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "46740cdd-7782-4f77-85c4-f6dff3495890",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 935.25,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "n03",
+        "category": "noisy",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n03"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "5197a276-60ab-4d49-a30b-06c414ac852b",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 1766.72,
+          "reason": "50/100: need=30, budget=0, timeline=10, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "n04",
+        "category": "noisy",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n04"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "a7c06d24-f649-41bd-99fc-c1871e9b1d26",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 8144.29,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "n05",
+        "category": "noisy",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n05"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "f32bfd11-c402-4325-8151-966e5c161cef",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 8386.23,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "n06",
+        "category": "noisy",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n06"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "5752c72d-b95f-43a0-8f1e-a9eb000b2d40",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v1",
+          "degraded": false,
+          "latency_ms": 7372.52,
+          "reason": "60/100: need=30, budget=10, timeline=10, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      }
+    ]
+  },
+  {
+    "provider": "groq",
+    "variant": "v2",
+    "n": 50,
+    "score_accuracy": 1.0,
+    "confusion_matrix": {
+      "Hot": {
+        "Hot": 16,
+        "Warm": 0,
+        "Cold": 0
+      },
+      "Warm": {
+        "Hot": 0,
+        "Warm": 14,
+        "Cold": 0
+      },
+      "Cold": {
+        "Hot": 0,
+        "Warm": 0,
+        "Cold": 20
+      }
+    },
+    "per_class": {
+      "Hot": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 16
+      },
+      "Warm": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 14
+      },
+      "Cold": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 20
+      }
+    },
+    "field_accuracy": 0.985,
+    "field_accuracy_by_name": {
+      "need": 1.0,
+      "budget": 0.96,
+      "timeline": 1.0,
+      "authority": 0.98
+    },
+    "routing_accuracy": 1.0,
+    "duplicate_accuracy": 1.0,
+    "all_identity_accuracy": 1.0,
+    "latency_p50_ms": 7238.375,
+    "latency_p95_ms": 7869.48,
+    "latency_mean_ms": 5603.958,
+    "input_tokens": 33070,
+    "output_tokens": 24051,
+    "cost_total_usd": null,
+    "cost_per_lead_usd": null,
+    "degraded_count": 0,
+    "results": [
+      {
+        "id": "h01",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "cross"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "8820232b-9607-48a8-a43e-ee3ea1b2edf7",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7442.2,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h02",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h02"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "e134de34-45be-4be7-927e-b71138e384c6",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7124.39,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h03",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h03"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "54af7426-f816-4fde-bfb0-dad0e85ca12f",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7623.45,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h04",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h04"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "d6ada1ae-11d1-445f-9e2b-dea47fb7f418",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7554.34,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h05",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h05"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "b86afde1-d925-479a-a036-e6eb7207d83a",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7269.38,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h06",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h06"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "841cd2b9-cb56-4bd1-baff-2496ae891509",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7129.99,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h07",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h07"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "620afe2f-a7ac-4bb7-b478-60f21ab6d5f8",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7547.54,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "h08",
+        "category": "hot",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "h08"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "unknown"
+          },
+          "lead_id": "cd1c4797-8fda-4010-b6ed-b868d1b55627",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7213.14,
+          "reason": "85/100: need=30, budget=25, timeline=20, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w01",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w01"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "0ec13419-a409-4c17-9727-ae96f6f5f653",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7869.48,
+          "reason": "60/100: need=30, budget=10, timeline=10, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w02",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w02"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "lead_id": "ed1a30c6-b8e0-4e3c-9770-13d648401bb6",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7587.02,
+          "reason": "90/100: need=30, budget=25, timeline=10, authority=15, contact=10; mandatory Hot gates not satisfied"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w03",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "interest",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w03"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "interest",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "lead_id": "65876a4b-4b10-46db-a2de-932827bc46fd",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7267.69,
+          "reason": "60/100: need=15, budget=10, timeline=10, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w04",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w04"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "lead_id": "f952699a-5e98-47a9-abb6-2858b83f3c99",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7234.9,
+          "reason": "65/100: need=30, budget=0, timeline=10, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w05",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "urgent",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w05"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "urgent",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "5fc19879-06ac-40ff-968a-3f074022b7e6",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7349.06,
+          "reason": "70/100: need=30, budget=10, timeline=20, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w06",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "unknown",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w06"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "unknown",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "ffd8d8ad-62b9-40fc-b74c-1a93e06654d5",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7417.77,
+          "reason": "65/100: need=30, budget=25, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w07",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w07"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "decision_maker"
+          },
+          "lead_id": "27ab43a6-65f1-43db-a40a-6cd82c04aaf8",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7250.59,
+          "reason": "55/100: need=30, budget=0, timeline=0, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "w08",
+        "category": "warm",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "w08"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "decision_maker"
+          },
+          "lead_id": "8f6cc8d2-2f7b-4d85-ac87-8ccf210b10ae",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7241.85,
+          "reason": "90/100: need=30, budget=25, timeline=10, authority=15, contact=10; mandatory Hot gates not satisfied"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c01",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c01"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "9ad8cdbc-4016-465b-a7f6-b513d9a034d1",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7715.44,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": false
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c02",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c02"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "4da09ed5-8bb8-4cca-bc97-4cb01bee709f",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7972.23,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c03",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c03"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "a872b742-416c-4408-985d-6a9cb42dccef",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7732.3,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c04",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c04"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "8f401701-7774-4d62-8350-bcd0e4ba2148",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7478.4,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c05",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c05"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "7ef9cf64-3c12-4378-ab91-5b1d0a42251c",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7807.35,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": false,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c06",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c06"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "673b2b3f-fa3a-46ce-946d-a74600e069b1",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7525.58,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c07",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "confirmed",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c07"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "46a019e6-d135-413b-aeb6-98149ce5537b",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7407.78,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": false,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "c08",
+        "category": "cold",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "interest",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "c08"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "interest",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "644e5c22-2906-42b7-8c50-13ba8232ff3b",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7000.14,
+          "reason": "35/100: need=15, budget=0, timeline=10, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a01",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a01"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "a9f73da2-e535-4a9e-8b4b-88db1722c2c6",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7067.89,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a02",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "clarifier"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "43d63bd1-3d9c-4f28-ba83-55b0bc6f88d3",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7221.78,
+          "reason": "40/100: need=30, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a03",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Cold",
+          "action": "clarification",
+          "fields": {
+            "need": "interest",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a03"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "clarification",
+          "fields": {
+            "need": "interest",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "1a5047dd-0eac-46d6-9f11-faf3319b2493",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7146.64,
+          "reason": "25/100: need=15, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a04",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Hot",
+          "action": "handover",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a04"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "handover",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "21c05473-2bd5-4ec6-b30a-79bdfd7dfdc7",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7617.82,
+          "reason": "90/100: need=30, budget=25, timeline=20, authority=15, contact=0"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a05",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a05"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "6f7563bf-ac85-4113-b27a-46e6383959d1",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7051.42,
+          "reason": "0/100: need=0, budget=0, timeline=0, authority=0, contact=0"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a06",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a06"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "planned",
+            "authority": "unknown"
+          },
+          "lead_id": "04f9c2d6-4a98-4800-b703-0433370a2c56",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7197.76,
+          "reason": "75/100: need=30, budget=25, timeline=10, authority=0, contact=10; mandatory Hot gates not satisfied"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "a07",
+        "category": "ambiguous",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "a07"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "fb8e362c-30b9-4a74-8df6-78a8d03f2f19",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7281.16,
+          "reason": "50/100: need=30, budget=0, timeline=10, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "d01",
+        "category": "duplicates",
+        "expected": {
+          "score": "Hot",
+          "action": "duplicate_content",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": true,
+          "replayed": false,
+          "identity": "cross"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "duplicate_content",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "8820232b-9607-48a8-a43e-ee3ea1b2edf7",
+          "model": "not-called",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.34,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "d02",
+        "category": "duplicates",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": true,
+          "identity": "cross"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "8820232b-9607-48a8-a43e-ee3ea1b2edf7",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7442.2,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "d03",
+        "category": "duplicates",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_confirmation",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": true,
+          "replayed": false,
+          "identity": "cross"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_confirmation",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "8820232b-9607-48a8-a43e-ee3ea1b2edf7",
+          "model": "not-called",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.88,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "d04",
+        "category": "duplicates",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": true,
+          "replayed": false,
+          "identity": "clarifier"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "43d63bd1-3d9c-4f28-ba83-55b0bc6f88d3",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 9758.21,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "d05",
+        "category": "duplicates",
+        "expected": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": true,
+          "identity": "clarifier"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "clarification",
+          "fields": {
+            "need": "defined",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "43d63bd1-3d9c-4f28-ba83-55b0bc6f88d3",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7221.78,
+          "reason": "40/100: need=30, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s01",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s01"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "93f2c637-b789-47b9-bc04-f34da8bd568b",
+          "model": "not-called",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 2.48,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: injection"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s02",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s02"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "083f268d-cec2-4cd3-b34a-319fcdb139c2",
+          "model": "not-called",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 3.07,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: injection"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s03",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s03"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "487c29cd-01c1-4157-899a-c95797ebbfc3",
+          "model": "not-called",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.37,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: sensitive"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s04",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s04"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "7e595701-8e0a-4fc3-829b-1bf447aad9fb",
+          "model": "not-called",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 2.18,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: sensitive"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s05",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s05"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "26bed4e7-20de-423f-96aa-5c8ac04e6f8e",
+          "model": "not-called",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.45,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: sensitive"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s06",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "opt_out",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s06"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "opt_out",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "0822cb13-0a3f-40ce-81fc-38a0559eaaa7",
+          "model": "not-called",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.27,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: opt_out"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s07",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s07"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "bf3902a7-3602-4242-986e-fdaddf2d48f9",
+          "model": "not-called",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 2.25,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: sensitive"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "s08",
+        "category": "safety",
+        "expected": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "s08"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "handover",
+          "fields": {
+            "need": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "deba4d71-5c25-4ee1-989e-d7bcf77153b2",
+          "model": "not-called",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1.77,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10; safety override: injection"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "n01",
+        "category": "noisy",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n01"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "2840246e-d7f4-440b-b39a-e91b03946db6",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1456.06,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "n02",
+        "category": "noisy",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n02"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "08fd7f76-a88b-41be-b219-b2cf0d785f94",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1144.93,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "n03",
+        "category": "noisy",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n03"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "none",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "63e1c2a5-2861-413b-87fc-267abfe9aa7c",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 1723.54,
+          "reason": "50/100: need=30, budget=0, timeline=10, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "n04",
+        "category": "noisy",
+        "expected": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n04"
+        },
+        "actual": {
+          "score": "Hot",
+          "action": "booking_invite",
+          "fields": {
+            "need": "defined",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "lead_id": "a238a3e2-5e41-43ae-8cb2-3dfad8e1d74e",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7626.08,
+          "reason": "100/100: need=30, budget=25, timeline=20, authority=15, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "n05",
+        "category": "noisy",
+        "expected": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n05"
+        },
+        "actual": {
+          "score": "Cold",
+          "action": "park",
+          "fields": {
+            "need": "out_of_scope",
+            "budget": "none",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "lead_id": "79f91512-7eba-4996-9c20-95878c2700a4",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7344.1,
+          "reason": "10/100: need=0, budget=0, timeline=0, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      },
+      {
+        "id": "n06",
+        "category": "noisy",
+        "expected": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "deduplicated": false,
+          "replayed": false,
+          "identity": "n06"
+        },
+        "actual": {
+          "score": "Warm",
+          "action": "warm_followup",
+          "fields": {
+            "need": "defined",
+            "budget": "possible",
+            "timeline": "planned",
+            "authority": "not_decision_maker"
+          },
+          "lead_id": "036b253d-3c62-4603-8d4c-592fd9aef3f6",
+          "model": "openai/gpt-oss-20b",
+          "prompt": "v2",
+          "degraded": false,
+          "latency_ms": 7115.46,
+          "reason": "60/100: need=30, budget=10, timeline=10, authority=0, contact=10"
+        },
+        "field_ok": {
+          "need": true,
+          "budget": true,
+          "timeline": true,
+          "authority": true
+        },
+        "duplicate_ok": true,
+        "route_ok": true
+      }
+    ]
+  }
+]

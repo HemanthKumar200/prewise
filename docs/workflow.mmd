@@ -1,0 +1,34 @@
+flowchart TD
+ IG[Instagram webhook] --> CAP[Validate and normalize]
+ WEB[Website form] --> CAP
+ CAP --> ID{Event ID and identity match}
+ ID -->|Same event| REPLAY[Return original result]
+ ID -->|New event| SAFE{Consent and safety}
+ SAFE -->|Opt-out| OPT[Suppress and cancel pending actions]
+ SAFE -->|Sensitive or injection or identity conflict| HUMAN[Human review queue]
+ SAFE -->|Normal| Q[Read-only qualification agent]
+ Q --> V{Pydantic JSON and evidence validation}
+ V -->|Malformed / timeout| RT[Retry and repair up to 3 attempts]
+ RT --> V
+ RT -->|Exhausted| FALL[Offline fallback and error queue]
+ FALL --> HUMAN
+ V -->|Valid| CRM[(SQLite CRM + history)]
+ CRM --> SCORE[Deterministic scoring]
+ SCORE -->|Low confidence / unreachable| HUMAN
+ SCORE -->|Hot| HOT[Booking invitation]
+ SCORE -->|Missing fields| ASK[One or two questions]
+ SCORE -->|Warm| WARM[Personalized template]
+ SCORE -->|Cold| PARK[Park / nurture]
+ ASK -->|Reply| CAP
+ ASK -->|No reply after 48h| PARK
+ HOT -->|Synthetic slot selection| BOOK[Simulated Google Meet preference]
+ HOT --> OUT[(Idempotent action outbox)]
+ WARM --> OUT
+ ASK --> OUT
+ BOOK --> OUT
+ OUT -->|Cap or opt-out| OPT
+ OUT -->|Simulated success| AUDIT[(Masked audit/activity)]
+ OUT -->|Delivery failed| ERROR[Durable error queue and retry]
+ CRM -->|DB retries exhausted| DEAD[Local dead-letter replay file]
+ HUMAN --> AUDIT
+ ERROR --> AUDIT

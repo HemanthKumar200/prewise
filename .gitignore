@@ -1,0 +1,15 @@
+.env
+.venv/
+.venv-cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/
+*.db*
+*.jsonl
+evaluation/results/live_*
+.DS_Store
+
+.env.*
+!.env.example
+reports/
